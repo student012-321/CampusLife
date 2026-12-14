@@ -62,4 +62,6 @@ Search helps users find application information, while activity history records 
 ## 8. Reusable UI Components
 Shared widgets, cards, forms, and bottom sheets promote consistency and reduce duplicated UI code.
 
+## 9. **Fingerprint Authentication:** Supports biometric authentication using the device's fingerprint sensor. 
+
 These improvements are designed to enhance usability while preserving the application's student-oriented purpose.
